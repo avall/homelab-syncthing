@@ -1,9 +1,10 @@
-syncthing:
+services:  
+  syncthing:
     image: syncthing/syncthing
     container_name: syncthing
     hostname: syncthing
     privileged: true
-    user: root
+    # user: root
     environment:
       - PUID=0
       - PGID=0
